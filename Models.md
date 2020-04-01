@@ -10,8 +10,8 @@ These are the data models that will either be sent to or received from the API. 
 | name | String |
 | model | String |
 | manufacturer | String |
-| lastGPS | Geopoint |
-| lastActiveTime | Timestamp |
+| lastGPS | [Geopoint](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#geopoint-model) |
+| lastActiveTime | [Timestamp](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#timestamp-model) |
 | hobbsTime | Number |
 | components | [String] |
 
@@ -63,9 +63,11 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 | **Key** | **Value Types** |
 | --- | --- |
 | planeId | String |
-| gpsLocation | Geopoint |
+| gpsLocation | [Geopoint](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#geopoint-model) |
 | hobbsTime | Number |
-| timeStamp | Timestamp |
+| timeStamp | [Timestamp](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#timestamp-model) |
+
+The Geopoint and Timestamp value types are custom types and their models are listed under the Helper Models category. 
 
 **Example**
 
