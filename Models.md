@@ -34,12 +34,55 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 }
 ```
 
+## Component Model
+| **Key** | **Value Type** |
+| --- | --- |
+| id | String |
+| planeId | String |
+| type | String |
+| model | String |
+| manufacturerName | String |
+| currentTime | Number |
+| maxTime | Number |
+
+**Example**
+
+```js
+{
+"id":"PckIbRz7Wce8CuiTJbS9",
+"manufacturerName":"Falcon & Swift",
+"planeId":"haiXav0EO6Q9cUf1h8e1",
+"type":"altimeter",
+"currentTime":4362,
+"model":"ALTN6INF-3",
+"maxTime":5000
+}
+```
+
+## Location Model
+| **Key** | **Value Types** |
+| --- | --- |
+| planeId | String |
+| gpsLocation | Geopoint |
+| hobbsTime | Number |
+| timeStamp | Timestamp |
+
+**Example**
+
+```js
+{
+"timeStamp":{"_seconds":1581356669,"_nanoseconds":17000000},
+"hobbsTime":3897,
+"planeId":"randomGeneratedPlaneId",
+"gpsLocation":{"_latitude":34.43274,"_longitude":-99.7331}
+}
+```
 ## Helper Models
 
 These models are found nested in other models so as to represent information that cannot be expressed as a single value.
 
 ### Geopoint Model
-| Key | Value Type |
+| **Key** | **Value Type** |
 | --- | --- |
 | _latitude | Number |
 | _longitude | Number |
@@ -54,7 +97,7 @@ These models are found nested in other models so as to represent information tha
 ```
 
 ### Timestamp Model
-| Key | Value Type |
+| **Key** | **Value Type** |
 | --- | --- |
 | _seconds | Number |
 | _nanoseconds | Number |
