@@ -1,5 +1,5 @@
 # General
-The API was built following standard REST methods. Depending on the required task, please use the appropriate REST method (GET, POST, DELETE, etc) as there may be unintended consequences if you initiate a request using the wrong method. The structure of the data models returned or required for each request are outlined in the Data Models wiki. If any error is encountered when using the API, refer to the Errors wiki to figure out what the problem may be. If the error is not outlined there, you may go ahead and contact me, Tendaishe, to work through whatever issue it is. All endpoints, except for the ones triggered by Particle web-hooks, require authentication. Make sure the Firebase token is included in the body of all requests.
+The API was built following standard REST methods. Depending on the required task, please use the appropriate REST method (GET, POST, DELETE, etc) as there may be unintended consequences if you initiate a request using the wrong method. The structure of the data models returned or required for each request are outlined in the [Data Models wiki](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models). If any error is encountered when using the API, refer to the Errors wiki to figure out what the problem may be. If the error is not outlined there, you may go ahead and contact me, Tendaishe, to work through whatever issue it is. All endpoints, except for the ones triggered by Particle web-hooks, require authentication. Make sure the Firebase token is included in the body of all requests.
 
 **_Note: Since we are still in the development stage, these endpoints can be accessed without the authentication tokens for now._**
  
@@ -16,7 +16,7 @@ These are the endpoints to access all plane related data from the server.
 
 **Usage:** Insert the respective clientId on the owner parameter in the url.
 
-**Success:** `Response: 200` and a JSON payload containing a plane model array.
+**Success:** `Response: 200` and a JSON payload containing a [plane model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#plane-model) array.
 
 **Purpose:** To get all planes that belong to a client. Ideally used on the Dashboard page showing a client's entire fleet of planes.
 
@@ -30,7 +30,7 @@ These are the endpoints to access all plane related data from the server.
 
 **Auth:** Required
 
-**Usage:** Insert plane model as JSON payload in the body of the request. If there are any missing fields from the model, it will return an error.
+**Usage:** Insert [plane model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#plane-model) as JSON payload in the body of the request. If there are any missing fields from the model, it will return an error.
 
 **Success:** `Response: 200` and a message, `Plane added successfully.`
 
@@ -49,7 +49,7 @@ These are the endpoints to access all components related data pertaining to a pl
 
 **Usage:** Insert the respective plane id on the planeId parameter to receive the components for that respective plane.
 
-**Success:** `Response: 200` and a JSON payload containing a components model array.
+**Success:** `Response: 200` and a JSON payload containing a [component model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#component-model) array.
 
 **Purpose:** To get all the components that are registered to a plane.
 
