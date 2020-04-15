@@ -73,7 +73,7 @@ These are the endpoints to access all plane related data from the server.
 
 **Success:** `Response: 200`, and a message `Plane deleted successfully from database`.
 
-**Purpose:** To erase any records of owning a plane just in case Uncle Sam is coming after you. Seriously, use the endpoint as a means of last resort. If the user is no longer using a plane, use the update endpoint to change the status of the plane. When endpoint is implemented on the client side, make sure you instill as much fear as I have instilled in you with regards to this endpoint.
+**Purpose:** To erase any records of owning a plane just in case Uncle Sam is coming after you. Seriously, use the endpoint as a means of last resort. If the user is no longer using a plane, use the update endpoint to change the status of the plane. When endpoint is implemented on the client side, make sure you instill as much fear as I have instilled in you with regards to using this endpoint.
 
 # Components endpoints
 These are the endpoints to access all components related data pertaining to a plane.
