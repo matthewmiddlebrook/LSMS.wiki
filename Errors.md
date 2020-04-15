@@ -24,7 +24,7 @@ Errors pertaining to the API are listed here. Errors will contain the response c
 
 **Problem:** Missing fields from the object being sent in the request.
 
-**Troubleshooting tips:** Double check the object that you are sending to make sure that it has all the keys listed in the respective data model.
+**Troubleshooting tips:** Double check the object that you are sending to make sure that it has all the keys listed in the [respective data model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models).
 
 ## Error 500
 
