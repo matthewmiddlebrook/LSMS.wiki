@@ -14,6 +14,7 @@ These are the data models that will either be sent to or received from the API. 
 | lastActiveTime | [Timestamp](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#timestamp-model) |
 | hobbsTime | Number |
 | components | [String] |
+| status | String |
  
 **Example**
 
@@ -28,7 +29,8 @@ These are the data models that will either be sent to or received from the API. 
 "hobbsTime":4873,
 "lastActiveTime":{"_seconds":1576130400,"_nanoseconds":0},
 "tailNumber":"DL200",
-"owner":"randomGeneratedClientId"
+"owner":"randomGeneratedClientId",
+"status":"active"
 }
 ```
 
@@ -48,6 +50,7 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 | manufacturerName | String |
 | currentTime | Number |
 | maxTime | Number |
+| status | String |
 
 **Example**
 
@@ -59,7 +62,8 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 "type":"altimeter",
 "currentTime":4362,
 "model":"ALTN6INF-3",
-"maxTime":5000
+"maxTime":5000,
+"status":"active"
 }
 ```
 
