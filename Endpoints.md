@@ -159,7 +159,7 @@ These are the endpoints to access all components related data pertaining to a pl
 # Changes endpoint
 This endpoint is to be used to get all information about changes made to a plane.
 
-##Retrieve all plane changes
+## Retrieve all plane changes
 
 `https://us-central1-lonestarmeters.cloudfunctions.net/api/changes?planeId=planeId`
 
