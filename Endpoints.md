@@ -109,6 +109,21 @@ These are the endpoints to access all components related data pertaining to a pl
 
 **Usage:** Insert [component model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#component-model) as JSON payload in the body of the request. As noted in the component model documentation, **do not include the id field** in the payload. If there are any other missing fields from the model, it will return an error.
 
+**Payload Example:**
+```js
+{
+    "component": {
+        "manufacturerName": "Falcon & Swift",
+        "planeId": "haiXav0EO6Q9cUf1h8e1",
+        "type": "altimeter",
+        "currentTime": 4362,
+        "model": "ALTN6INF-3",
+        "maxTime": 7000,
+        "status": "active"
+    }
+}
+```
+
 **Success:** `Response: 200`, and a message `Component has been added successfully to the database`.
 
 **Purpose:** To add a component to the plane's list of components.
