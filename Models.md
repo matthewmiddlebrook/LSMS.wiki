@@ -94,6 +94,41 @@ The `id` field in the model is automatically populated with a random UUID genera
 
 The Geopoint and Timestamp value types are custom types and their models are listed under the Helper Models category.
 
+## Change Model
+| **Key** | **Value Types** |
+| --- | --- |
+| planeId | String |
+| componentId | String |
+| componentType | String |
+| previousValue | String |
+| newValue | String |
+| propertyChanged | String |
+| reason | String |
+| timeStamp | Timestamp |
+| typeOfChange | String |
+
+**Example**
+```js
+{
+    "timeStamp": {
+        "_seconds": 1587421659,
+        "_nanoseconds": 717000000
+    },
+    "newValue": 4500,
+    "typeOfChange": "Correction",
+    "planeId": "haiXav0EO6Q9cUf1h8e1",
+    "reason": "Wrong entry initially",
+    "componentType": "altimeter",
+    "previousValue": 5000,
+    "componentId": "PckIbRz7Wce8CuiTJbS9",
+    "propertyChanged": "maxTime"
+}
+```
+
+**Notes**
+
+The componentId and componentType fields will contain the statement `n/a` if the change was made to the details of a plane and not a specific component. This can be used as a marker to differentiate whether this is a component related change or plane related change.
+
 ## Helper Models
 
 These models are found nested in other models so as to represent information that cannot be expressed as a single value.
