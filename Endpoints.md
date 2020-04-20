@@ -30,7 +30,21 @@ These are the endpoints to access all plane related data from the server.
 
 **Auth:** Required
 
-**Usage:** Insert [plane model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#plane-model) as JSON payload in the body of the request. As noted in the plane model documentation, **do not include the id field** in the payload. If there are any other missing fields from the model, it will return an error.
+**Usage:** Insert [plane model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#plane-model) as JSON payload in the body of the request. As noted in the plane model documentation, **do not include the id, lastActiveTime, lastGPS, hobbsTime, components and owner fields** in the payload. If there are any other missing fields from the model, it will return an error.
+
+**Payload Example:**
+```js
+{
+    "plane": {
+        "name": "Spirit of the world",
+        "model": "777-200LR",
+        "manufacturer": "Boeing",
+        "deviceId": "theDeviceIdNumber",
+        "tailNumber": "DL200",
+        "status": "active"
+    }
+}
+```
 
 **Success:** `Response: 200` and a message, `Plane added successfully.`
 
