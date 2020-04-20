@@ -100,8 +100,8 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 | planeId | String |
 | componentId | String |
 | componentType | String |
-| previousValue | String |
-| newValue | String |
+| previousValue | String/Number |
+| newValue | String/Number |
 | propertyChanged | String |
 | reason | String |
 | timeStamp | Timestamp |
@@ -127,7 +127,7 @@ The Geopoint and Timestamp value types are custom types and their models are lis
 
 **Notes**
 
-The componentId and componentType fields will contain the statement `n/a` if the change was made to the details of a plane and not a specific component. This can be used as a marker to differentiate whether this is a component related change or plane related change.
+The componentId and componentType fields will contain the statement `n/a` if the change was made to the details of a plane and not a specific component. This can be used as a marker to differentiate whether this is a component related change or plane related change. Due to Javascript's weakly typed nature, the previousValue and newValue fields may either return a String or a Number. This all depends on the type of the property that has been changed.
 
 ## Helper Models
 
