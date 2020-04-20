@@ -169,6 +169,6 @@ This endpoint is to be used to get all information about changes made to a plane
 
 **Usage:** Insert the respective plane id on the planeId parameter to receive all changes made to the respective plane.
 
-**Success:** `Response 200`, and a payload with an array of [Change](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#change-model) objects.
+**Success:** `Response 200`, and a JSON payload containing a [change model](https://github.com/matthewmiddlebrook-acu/LSMS/wiki/Models#change-model) array.
 
 **Purpose:** To get all changes and updates that may have been made to the plane and it's components.
